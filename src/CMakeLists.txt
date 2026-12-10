@@ -147,7 +147,6 @@ target_link_libraries(kolfprivate
     KF6::ConfigCore
     KF6::DBusAddons
     KF6::I18n
-    KF6::JobWidgets
     KF6::KIOCore
     KF6::TextWidgets
     KF6::XmlGui
