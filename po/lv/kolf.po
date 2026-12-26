@@ -5,21 +5,22 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Einars Sprugis <einars8@gmail.com>, 2010, 2011.
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kolf\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2024-11-12 20:51+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.08.3\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 24.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -121,7 +122,7 @@ msgstr "Ko darīsi tālāk?"
 #, kde-format
 msgctxt "@title:window"
 msgid "%1 in a Hazard"
-msgstr "%1 atrodas briesmās"
+msgstr "%1 ir šķērslī"
 
 #: game.cpp:1594
 #, kde-format
@@ -200,7 +201,7 @@ msgstr "Nogāze"
 #: kolf.cpp:64
 #, kde-format
 msgid "Puddle"
-msgstr "Ūdens"
+msgstr "Peļķe"
 
 #: kolf.cpp:65
 #, kde-format
@@ -210,7 +211,7 @@ msgstr "Siena"
 #: kolf.cpp:66
 #, kde-format
 msgid "Cup"
-msgstr "Kauss"
+msgstr "Mērķa bedrīte"
 
 #: kolf.cpp:67
 #, kde-format
@@ -361,7 +362,7 @@ msgstr "Rādīt nūjas &virziena vadlīniju"
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable All Dialog Boxes"
-msgstr "Ieslēgt visus paziņojumu lodziņus"
+msgstr "Ieslēgt visus dialoglodziņus"
 
 #: kolf.cpp:194
 #, kde-format
@@ -418,7 +419,7 @@ msgstr "Izvēlies datni, kurā saglabāt spēli"
 #, kde-format
 msgctxt "@title:window"
 msgid "Pick Kolf Saved Game"
-msgstr "Turpini saglabātu „Kolf“ spēli"
+msgstr "Izvēlies saglabātu „Kolf“ spēli"
 
 #: kolf.cpp:656
 #, kde-format
@@ -440,7 +441,7 @@ msgstr "Bedrī&te"
 #: kolfui.rc:31
 #, kde-format
 msgid "&Go"
-msgstr "&Gājiens"
+msgstr "&Pāriet"
 
 #: landscape.cpp:146
 #, kde-format
@@ -522,7 +523,7 @@ msgstr "KDE minigolfa spēle"
 #: main.cpp:66
 #, kde-format
 msgid "(c) 2002-2010, Kolf developers"
-msgstr "(c) 2002—2010, „Kolf“ izstrādātāji"
+msgstr "(c) 2002–2010, „Kolf“ izstrādātāji"
 
 #: main.cpp:70
 #, kde-format
@@ -552,7 +553,7 @@ msgstr "Niklas Knutsson"
 #: main.cpp:72
 #, kde-format
 msgid "Advanced putting mode"
-msgstr "Paplašinātais sišanas režīms"
+msgstr "Papildu sišanas režīms"
 
 #: main.cpp:73
 #, kde-format
@@ -652,7 +653,7 @@ msgstr "par %1"
 #: main.cpp:116
 #, kde-format
 msgid "Course %1 does not exist."
-msgstr "Kurss „%1“ nepastāv"
+msgstr "Kurss „%1“ nepastāv."
 
 #: newgame.cpp:40
 #, kde-format
@@ -682,7 +683,7 @@ msgstr "Kurss"
 #, kde-format
 msgctxt "@title"
 msgid "Choose Course to Play"
-msgstr "Izvēlieties kursu"
+msgstr "Izvēlies kursu"
 
 #: newgame.cpp:135
 #, kde-format
@@ -711,7 +712,7 @@ msgstr "Pievienot…"
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
-msgstr "Izņemt"
+msgstr "Noņemt"
 
 #: newgame.cpp:186
 #, kde-format
@@ -766,7 +767,7 @@ msgstr[2] "%1 bedrīšu"
 #, kde-format
 msgctxt "@title:window"
 msgid "Pick Kolf Course"
-msgstr "Izvēlieties „Kolf“ kursu"
+msgstr "Izvēlies „Kolf“ kursu"
 
 #: newgame.cpp:310
 #, kde-format
@@ -858,7 +859,7 @@ msgstr "Jauns teksts"
 #, kde-format
 msgctxt "@title:row"
 msgid "Par"
-msgstr "Partija"
+msgstr "Par"
 
 #: scoreboard.cpp:28
 #, kde-format
