@@ -8,13 +8,13 @@
 # obsoleteman <tulliana@gmail.com>, 2008-2009.
 # Volkan Gezer <volkangezer@gmail.com>, 2013, 2015.
 # Yıldız Kardeşler <turkishprogram@xposta.com>, 2004.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025, 2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdegames-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2026-05-02 19:41+0300\n"
+"PO-Revision-Date: 2026-12-29 23:34+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -22,12 +22,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Onur Otlu, Emir SARI"
+msgstr "Onur OTLU, Emir SARI"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -61,7 +61,7 @@ msgstr "Saha yazarı:"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Par:"
-msgstr "En az vuruş:"
+msgstr "Par:"
 
 #: game.cpp:289
 #, kde-format
@@ -73,13 +73,13 @@ msgstr "En çok:"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Maximum number of strokes player can take on this hole."
-msgstr "Bu delik üzerinde oyuncunun yapabileceği en çok vuruş sayısı."
+msgstr "Oyuncunun bu delikte yapabileceği en yüksek vuruş sayısı."
 
 #: game.cpp:294
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Maximum number of strokes"
-msgstr "En çok vuruş sayısı"
+msgstr "En yüksek vuruş sayısı"
 
 #: game.cpp:295
 #, kde-format
@@ -107,7 +107,7 @@ msgstr "Saha Adı"
 #, kde-format
 msgctxt "@item harzard action"
 msgid "Drop Outside of Hazard"
-msgstr "Tehlikesiz Yere Düşür"
+msgstr "Engelin Dışına Bırak"
 
 #: game.cpp:1424
 #, kde-format
@@ -124,7 +124,7 @@ msgstr "Sonraki atışınızda ne yapmak istiyorsunuz?"
 #, kde-format
 msgctxt "@title:window"
 msgid "%1 in a Hazard"
-msgstr "%1 Tehlikeli Yerde"
+msgstr "%1 Engele Düştü"
 
 #: game.cpp:1594
 #, kde-format
@@ -202,7 +202,7 @@ msgstr "Eğim"
 #: kolf.cpp:64
 #, kde-format
 msgid "Puddle"
-msgstr "Çamur"
+msgstr "Su Birikintisi"
 
 #: kolf.cpp:65
 #, kde-format
@@ -212,7 +212,7 @@ msgstr "Duvar"
 #: kolf.cpp:66
 #, kde-format
 msgid "Cup"
-msgstr "Pokal"
+msgstr "Çukur"
 
 #: kolf.cpp:67
 #, kde-format
@@ -227,12 +227,12 @@ msgstr "Yel Değirmeni"
 #: kolf.cpp:69
 #, kde-format
 msgid "Black Hole"
-msgstr "Siyah Delik"
+msgstr "Kara Delik"
 
 #: kolf.cpp:70
 #, kde-format
 msgid "Floater"
-msgstr "Kaydırıcı"
+msgstr "Yüzer Platform"
 
 #: kolf.cpp:71
 #, kde-format
@@ -242,7 +242,7 @@ msgstr "Köprü"
 #: kolf.cpp:72
 #, kde-format
 msgid "Sign"
-msgstr "İşaret"
+msgstr "Tabela"
 
 #: kolf.cpp:73
 #, kde-format
@@ -277,7 +277,7 @@ msgstr "Oyunu &Farklı Kaydet…"
 #, kde-format
 msgctxt "@option:check"
 msgid "&Edit"
-msgstr "Dü&zen"
+msgstr "Dü&zenle"
 
 #: kolf.cpp:117
 #, kde-format
@@ -303,7 +303,7 @@ msgstr "&Atışı Geri Al"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Switch to Hole"
-msgstr "Deliğe Çevir"
+msgstr "Deliğe Geç"
 
 #: kolf.cpp:140
 #, kde-format
@@ -357,7 +357,7 @@ msgstr "&Bilgi göster"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show Putter &Guideline"
-msgstr "Koyucu göstergesini &her zaman göster"
+msgstr "Sopa kılavuz çizgisini &göster"
 
 #: kolf.cpp:189
 #, kde-format
@@ -386,7 +386,7 @@ msgstr "Öğ&retici"
 #: kolf.cpp:454 kolf.cpp:498 kolf.cpp:525 newgame.cpp:250
 #, kde-format
 msgid "Par"
-msgstr "En Az Vuruş"
+msgstr "Par"
 
 #: kolf.cpp:485
 #, kde-format
@@ -497,21 +497,21 @@ msgstr "Ters yön"
 #, kde-format
 msgctxt "@option:check"
 msgid "Unmovable"
-msgstr "Hareket edemez"
+msgstr "Hareket ettirilemez"
 
 #: landscape.cpp:578
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Whether or not this slope can be moved by other objects, like floaters."
 msgstr ""
-"Diğer nesnelerin yerlerinin değiştirilmesi ile çıkan artış; örneğin, "
-"kaydırıcı gibi."
+"Bu eğimin yüzer platformlar gibi diğer nesneler tarafından hareket ettirilip "
+"ettirilemeyeceği."
 
 #: landscape.cpp:582
 #, kde-format
 msgctxt "@lable:spinbox"
 msgid "Grade:"
-msgstr "Puan:"
+msgstr "Eğim:"
 
 #: main.cpp:62
 #, kde-format
@@ -556,7 +556,7 @@ msgstr "Niklas Knutsson"
 #: main.cpp:72
 #, kde-format
 msgid "Advanced putting mode"
-msgstr "Gelişmiş koyma kipi"
+msgstr "Gelişmiş vuruş kipi"
 
 #: main.cpp:73
 #, kde-format
@@ -586,7 +586,7 @@ msgstr "Rob Renaud"
 #: main.cpp:76
 #, kde-format
 msgid "Wall-bouncing help"
-msgstr "Duvar zıplama yardımı"
+msgstr "Duvardan sekme yardımı"
 
 #: main.cpp:77
 #, kde-format
@@ -651,7 +651,7 @@ msgstr "%1 delik"
 #: main.cpp:109
 #, kde-format
 msgid "par %1"
-msgstr "En az vuruş %1"
+msgstr "par %1"
 
 #: main.cpp:116
 #, kde-format
@@ -741,8 +741,8 @@ msgid ""
 "In strict mode, undo, editing, and switching holes is not allowed. This is "
 "generally for competition. Only in strict mode are highscores kept."
 msgstr ""
-"Deliklerin düzenlenmesi veya değiştirilmesine izin verilmez. Bu durum "
-"genellikle yarışmalar içindir."
+"Katı kipte geri almaya, düzenlemeye ve delik değiştirmeye izin verilmez. Bu "
+"genellikle yarışmalar içindir. Yüksek puanlar yalnızca katı kipte tutulur."
 
 #: newgame.cpp:242
 #, kde-format
@@ -754,7 +754,7 @@ msgstr "%1 tarafından"
 #, kde-format
 msgctxt "@info"
 msgid "Par %1"
-msgstr "En az vuruş %1"
+msgstr "Par %1"
 
 #: newgame.cpp:244
 #, kde-format
@@ -792,7 +792,7 @@ msgstr[1] " derece"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Exiting ball angle:"
-msgstr "Top açısından çıkılıyor:"
+msgstr "Topun çıkış açısı:"
 
 #: objects.cpp:267
 #, kde-format
@@ -830,13 +830,13 @@ msgstr "&Alt"
 #, kde-format
 msgctxt "@label:chooser"
 msgid "Walls on:"
-msgstr "Duvarlar açık:"
+msgstr "Duvar olan yanlar:"
 
 #: obstacles.cpp:435
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Sign HTML:"
-msgstr "HTML imzala:"
+msgstr "Tabela HTML’si:"
 
 #: obstacles.cpp:444
 #, kde-format
@@ -859,7 +859,7 @@ msgstr "Yeni Metin"
 #, kde-format
 msgctxt "@title:row"
 msgid "Par"
-msgstr "En Az Vuruş"
+msgstr "Par"
 
 #: scoreboard.cpp:28
 #, kde-format
